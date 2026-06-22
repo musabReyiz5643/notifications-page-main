@@ -1,0 +1,14 @@
+@layer utilities {
+  .attribution {
+    margin-top: 10px;
+    font-size: 1rem;
+    text-align: center;
+    color: black;
+    text-shadow: 2px 3px 10px black;
+    font-weight: 600;
+  }
+
+  .attribution a {
+    color: hsl(228, 45%, 44%);
+  }
+}
